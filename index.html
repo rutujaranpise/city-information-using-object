@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h1>Search City:</h1>
+<input type="text" placeholder="enter city name" id="input">
+<br>
+<br>
+<button onclick="getinfo()">Get Info</button>
+<div id="info"></div>
+
+    <script>
+       
+          function getinfo(){
+             const cityelement=document.getElementById("input");
+             
+            const  city= cityelement.value.toLowerCase();
+         
+            const citydetails=cityinfo[city];
+            if (!citydetails){
+                alert(`city not found`);
+                return 0;
+            }
+
+             const info=document.getElementById("info");
+             info.innerHTML=`
+             <img src="${citydetails.Image}" height=200px/>
+             <h2>Name:${citydetails.Name} </h2>
+              <h2>Location:${citydetails.Location} </h2>
+              <p>Population: ${citydetails.Population} </p>
+                <p>Language: ${citydetails.Language} </p>
+                 <p>Famous_for: ${citydetails.Famous_for} </p>
+             `
+          }
+       const cityinfo = {
+    "pune": {
+        "Image":"https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2021/07/pune-1625115438.jpg  "  ,
+        "Name":"Pune",
+        "Location": "Western India, near the Sahyadri hills about 150 km from Mumbai.",
+        "Population": "Around 7 million (as of 2025, approx)",
+        "Language": "Marathi (official), with Hindi and English widely spoken.",
+        "Famous_for": "Education, IT industry, automotive sector, and pleasant climate."
+    },
+    "nagpur": {
+        "Name":"Nagpur",
+        "Image":"https://s7ap1.scene7.com/is/image/incredibleindia/1-dhamma-chakra-stupa-nagpur-maharashtra-city-hero?qlt=82&ts=1726669922076",
+        "Location": "Central India, in the Vidarbha region of Maharashtra.",
+        "Population": "Around 3 million (approx, as of 2025).",
+        "Language": "Marathi (official), with Hindi and English commonly spoken.",
+        "Famous_for": "Oranges, Deekshabhoomi, and as a political and commercial hub."
+    },
+    "delhi": {
+        "Name":"Delhi",
+         "Image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnvVdutWrimbENAboVoFyt4j08IfUlOtQS_Q&s",
+        "Location": "Northern India, on the banks of the Yamuna River.",
+        "Population": "Around 33 million (as of 2025, approx).",
+        "Language": "Hindi (official), with English widely used.",
+        "Famous_for": "Historical monuments, government buildings, markets, and diverse culture."
+    },
+    "mumbai": {
+        "Name":"Mumbai",
+         "Image":"https://media.istockphoto.com/id/860528756/photo/the-bandraworli-sea-link-mumbai-india.jpg?s=612x612&w=0&k=20&c=xT9TK7oYkP6TP62lHqP0H-9mfz9cWva4OcYEnt06cjc=",
+        "Location": "On the western coast of India, along the Arabian Sea.",
+        "Population": "About 20 million (approx, as of 2025).",
+        "Language": "Marathi (official), with Hindi and English widely spoken.",
+        "Famous_for": "Bollywood, the Bombay Stock Exchange, and vibrant lifestyle."
+    },
+    "gujarat": {
+        "Name":"Gujarat",
+         "Image":"https://c8.alamy.com/comp/DGHT2R/city-gate-with-a-representation-of-lions-junagadh-gujarat-india-DGHT2R.jpg",
+        "Largest city": "Ahmedabad",
+        "Population": "Around 70 million (approx, as of 2025)",
+        "Language": "Gujarati (official), with Hindi and English also spoken.",
+        "Famous_for": "Textile and diamond industries, Gir National Park, and Navratri festival."
+    },
+    "rajasthan": {
+        "Name":"Rajasthan",
+         "Image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj0tPc_5GBmWr3CUIkHWa8Hw_3MlgaBlv_Dg&s",
+        "Capital": "Jaipur (also known as the Pink City)",
+        "Population": "Around 85 million (approx, as of 2025)",
+        "Language": "Hindi and Rajasthani are widely spoken.",
+        "Famous_for": "Thar Desert, colorful festivals, handicrafts, and grand forts."
+    },
+    "nashik": {
+        "Name":"Nashik",
+         "Image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaxyRFFP0gcMhd-0OzDrNC4WTRzkyrnVDXvw&s",
+        "Location": "On the banks of the Godavari River, in northwestern Maharashtra.",
+        "Population": "Around 2 million (approx, as of 2025).",
+        "Language": "Marathi (official), with Hindi and English commonly spoken.",
+        "Famous_for": "Vineyards and wineries, temples, and the Kumbh Mela."
+    },
+    "kolhapur": {
+        "Name":"kolhapur",
+         "Image":"https://cdn.britannica.com/58/124458-050-DDC9106D/New-Palace-Kolhapur-Maharashtra-India.jpg",
+        "Location": "In southwestern Maharashtra, on the banks of the Panchganga River.",
+        "Population": "Around 1 million (approx, as of 2025).",
+        "Language": "Marathi (official), with Hindi and English also spoken.",
+        "Famous_for": "Mahalaxmi Temple, Kolhapuri chappals, and spicy food."
+    },
+    "satara": {
+        "Name":"Satara",
+         "Image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQShaUJ2DmkNyH76LxtaxpUlhwmiFfYnmbbvQ&s",
+        "Location": "In western Maharashtra, near the Sahyadri mountain range.",
+        "Population": "Around 400,000 (approx, as of 2025).",
+        "Language": "Marathi (official), with Hindi and English also spoken.",
+        "Famous_for": "Kaas Plateau (Valley of Flowers), Ajinkyatara Fort, and heritage sites."
+    }
+};
+    </script>
+</body>
+</html>
