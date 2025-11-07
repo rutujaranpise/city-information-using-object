@@ -4,15 +4,79 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        body{
+            padding: 0px;
+            margin: 0px;
+        }
+        #image{
+            margin-top: 20px;
+           border: 1px solid black;
+           height: 250px;
+            width: 250px;
+        }
+        .btn{
+         border-radius: 20px;
+         background-color: brown;
+         color: white;
+         font-size: 14px;
+         padding: 5px;
+         text-align: center;
+         border: none;
+           cursor: pointer;
+        }
+        .btn:hover{
+            background-color: rgb(116, 54, 54);
+        }
+        .container{
+            border: 1px solid black;
+          padding: 10px;
+          margin: 10px;
+          border-radius: 20px;
+          box-sizing: border-box;
+          text-align: center;
+          box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        }
+        .cityname{
+            color: brown;
+        }
+        #input{
+              .heading{
+            text-align: center;
+            
+        }
+        }
+       
+        @media (max-width=600px){
+           .heading{
+          
+            font-size: 16px;
+        }
+        #image{
+            margin-top: 20px;
+           height: 200px;
+             width: 100%;
+        }
+           #image:hover{
+            box-shadow: 1  2 2px black;
+           }
+         .container{
+            padding: 10px;
+         }
+        }
+    </style>
 </head>
 <body>
-<h1>Search City:</h1>
+    <div class="container">
+<h1 class="heading">Search City:</h1>
 <input type="text" placeholder="enter city name" id="input">
 <br>
 <br>
-<button onclick="getinfo()">Get Info</button>
-<div id="info"></div>
+<button onclick="getinfo()" class="btn">Get Info</button>
+<br>
 
+<div id="info"></div>
+</div>
     <script>
        
           function getinfo(){
@@ -28,8 +92,8 @@
 
              const info=document.getElementById("info");
              info.innerHTML=`
-             <img src="${citydetails.Image}" height=200px/>
-             <h2>Name:${citydetails.Name} </h2>
+             <img src="${citydetails.Image}"  width:100px id="image"/>
+             <h2 class="cityname">Name:${citydetails.Name} </h2>
               <h2>Location:${citydetails.Location} </h2>
               <p>Population: ${citydetails.Population} </p>
                 <p>Language: ${citydetails.Language} </p>
